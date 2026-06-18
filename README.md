@@ -1,9 +1,6 @@
 # 每日 AI 与机器人技术情报 · 数字员工系统
 
 三个 AI Agent 协作，每天早上自动推送一份 AI + 机器人 + 产业的技术情报日报。
-
-**在线演示**：[REDACTED-SERVER-IP.invalid:8501](http://REDACTED-SERVER-IP.invalid:8501)
-
 ---
 
 ## 做了什么
